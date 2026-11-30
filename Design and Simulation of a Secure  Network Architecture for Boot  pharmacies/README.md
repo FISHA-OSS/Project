@@ -1,4 +1,4 @@
-# Design and Simulation of a Secure  Network Architecture for Boot  pharmacies
+# Design and Simulation of a Secure  Network Architecture for Boots  pharmacies
 
 Enterprise Network Design and Security project.
 
